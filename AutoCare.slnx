@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AutoCare.Api/AutoCare.Api.csproj" />
+    <Project Path="src/AutoCare.BuildingBlocks/AutoCare.BuildingBlocks.csproj" />
+    <Project Path="src/AutoCare.Modules.Vehicles.Application/AutoCare.Modules.Vehicles.Application.csproj" />
+    <Project Path="src/AutoCare.Modules.Vehicles.Contracts/AutoCare.Modules.Vehicles.Contracts.csproj" />
+    <Project Path="src/AutoCare.Modules.Vehicles.Domain/AutoCare.Modules.Vehicles.Domain.csproj" />
+    <Project Path="src/AutoCare.Modules.Vehicles.Infrastructure/AutoCare.Modules.Vehicles.Infrastructure.csproj" />
+  </Folder>
+</Solution>
